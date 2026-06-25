@@ -1,0 +1,6 @@
+{
+  "name": "CivicAI - Community Hero",
+  "description": "Hyperlocal civic issue reporting platform with Gemini AI analysis, community verification, gamified hero scores, and an impact dashboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
