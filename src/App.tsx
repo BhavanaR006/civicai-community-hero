@@ -20,7 +20,7 @@ export default function App() {
         console.error(e);
       }
     }
-    return { name: "Ravindra Bhavana", email: "ravibhavana33@gmail.com" };
+    return { name: "R Bhavana", email: "ravibhavana33@gmail.com" };
   });
 
   // Persist identity changes

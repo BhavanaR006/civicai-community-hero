@@ -1,5 +1,7 @@
 # CivicAI — Community Hero
 
+**Live Demo:** https://civicai-446925515478.asia-south1.run.app
+
 An AI-powered hyperlocal civic issue reporting and tracking platform. Citizens photograph community problems, get instant AI analysis via Google Gemini, and track resolution through a gamified system.
 
 **Built for the Vibe2Ship Hackathon — Problem Statement 2: Community Hero — Hyperlocal Problem Solver**
@@ -48,7 +50,7 @@ An AI-powered hyperlocal civic issue reporting and tracking platform. Citizens p
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/civicai-community-hero.git
+git clone https://github.com/BhavanaR006/civicai-community-hero.git
 cd civicai-community-hero
 
 # Install dependencies
